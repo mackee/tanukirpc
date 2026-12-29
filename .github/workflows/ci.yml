@@ -17,7 +17,7 @@ jobs:
     name: Go test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v6.5.0
         with:
           go-version-file: go.mod
@@ -30,7 +30,7 @@ jobs:
     name: TypeScript integration
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v6.5.0
         with:
           go-version-file: go.mod
@@ -55,7 +55,7 @@ jobs:
       run:
         working-directory: _example/${{ matrix.example }}
     steps:
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v6.5.0
         with:
           go-version-file: go.mod
