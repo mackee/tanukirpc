@@ -3,7 +3,7 @@ module github.com/mackee/tanukirpc/_example/simple-registry
 go 1.26.0
 
 require (
-	github.com/go-chi/chi/v5 v5.2.5
+	github.com/go-chi/chi/v5 v5.5.0
 	github.com/mackee/tanukirpc v0.0.0-20240730100544-d1bd0e828fe7
 	github.com/mattn/go-sqlite3 v1.14.22
 )
