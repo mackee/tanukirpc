@@ -1,0 +1,20 @@
+name: Dependabot auto-merge
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  automerge:
+    # Opt-in: set the repository variable after requiring the CI checks on main.
+    if: >-
+      vars.DEPENDABOT_AUTOMERGE == 'true' &&
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      github.repository == 'mackee/tanukirpc'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: mackee/workflows/dependabot-automerge@v0.1.0
